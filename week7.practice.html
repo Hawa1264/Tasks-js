@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+
+<script>
+const student = {
+    name: "Amina",
+    age: 20,
+    course: "Data Science"
+};
+console.log(student);
+</script>
+
+
+<script>
+const car = {
+    brand: "Toyota",
+    model: "Corolla",
+    year: 2020
+};
+console.log(car);
+</script>
+
+
+<script>
+const mobile = {
+    company: "Samsung",
+    storage: "128GB",
+    battery: "85%"
+};
+console.log(mobile);
+</script>
+
+<script>
+function Employee(name, salary, role) {
+    this.name = name;
+    this.salary = salary;
+    this.role = role;
+}
+const emp = new Employee("Khalid", 500, "Manager");
+console.log(emp);
+</script>
+
+
+<script>
+function Product(productName, price, inStock) {
+    this.productName = productName;
+    this.price = price;
+    this.inStock = inStock;
+}
+const product = new Product("Laptop", 1200, true);
+console.log(product);
+</script>
+
+
+<script>
+function Book(title, author, pages) {
+    this.title = title;
+    this.author = author;
+    this.pages = pages;
+}
+const book = new Book("JavaScript Basics", "John Doe", 250);
+console.log(book);
+</script>
+
+
+<script>
+class Teacher {
+    constructor(name = "Fatima", subject = "Math", experience = 5) {
+        this.name = name;
+        this.subject = subject;
+        this.experience = experience;
+    }
+}
+const teacher = new Teacher();
+console.log(teacher);
+</script>
+
+
+<script>
+    class BankAccount {
+    constructor(accountNumber, OwnerName, Balance){
+        this.accountNumber = accountNumber;
+        this.OwnerName = OwnerName;
+        this.Balance = Balance;
+    }
+
+    deposit(amount){
+        this.Balance += amount;
+        console.log("Deposit success! New balance =", this.Balance);
+    }
+
+    withdraw(amount){
+        this.Balance -= amount;
+        console.log("Withdraw success! New balance =", this.Balance);
+    }
+}
+
+const account1 = new BankAccount("c124788", "Hawo", 1000);
+
+account1.deposit(200);   // 1000 → 1200
+account1.withdraw(300);  // 1200 → 900
+
+class BankAccount {
+    constructor(accountNumber, ownerName, balance) {
+        this.accountNumber = accountNumber;
+        this.ownerName = ownerName;
+        this.balance = balance;
+    }
+}
+const account = new BankAccount("AC12345", "Abdirahman", 3000);
+console.log(account);
+</script>
+
+
+<script>
+class Animal {
+    constructor(type, color, age) {
+        this.type = type;
+        this.color = color;
+        this.age = age;
+    }
+}
+const animal = new Animal("Cat", "White", 2);
+console.log(animal);
+</script>
+
+
+<script>
+const laptop = {
+    brand: "Dell",
+    ram: "8GB",
+    price: 700
+};
+console.log(laptop.brand);
+laptop.ram = "16GB";
+console.log(laptop);
+</script>
+
+
+<script>
+const profile = {
+    username: "Ali2025",
+    email: "ali@example.com",
+    age: 22
+};
+console.log(profile.email);
+profile.email = "ali.new@example.com";
+console.log(profile);
+</script>
+
+
+<script>
+const room = {
+    roomNumber: 105,
+    price: 50,
+    type: "Single"
+};
+console.log(room.price);
+room.price = 40;
+console.log(room);
+</script>
+
+
+
+
+<script>
+const honda = {
+    brand: "Honda",
+    model: "Civic",
+    year: 2019
+};
+honda.owner = "Omar";
+honda["last-service-date"] = "2025-01-01";
+console.log(honda);
+</script>
+
+
+<script>
+const stud = {
+    name: "Maryam",
+    grade: "A",
+    school: "Afbaro Academy"
+};
+stud.age = 18;
+stud["favorite-subject"] = "Physics";
+console.log(stud);
+</script>
+
+
+<script>
+const item = {
+    itemName: "Milk",
+    price: 2,
+    category: "Food"
+};
+item.quantity = 30;
+item["discount-percentage"] = 10;
+console.log(item);
+</script>
+
+
+<script>
+const menu = {
+    burger: 5,
+    pizza: 8,
+    juice: 3
+};
+for (let item in menu) {
+    console.log(item, menu[item]);
+}
+</script>
+
+
+<script>
+const city = {
+    population: 500000,
+    mayor: "Hassan",
+    area: "200 sq km"
+};
+for (let key in city) {
+    console.log(key, city[key]);
+}
+</script>
+
+
+<script>
+const schedule = {
+    math: "8:00 AM",
+    english: "10:00 AM",
+    science: "1:00 PM"
+};
+for (let subject in schedule) {
+    console.log(subject, schedule[subject]);
+}
+</script>
+
+
+
+<script>
+const movie = {
+    title: "Inception",
+    duration: "2h 30m",
+    rating: 9
+};
+console.log(JSON.stringify(movie));
+</script>
+
+
+<script>
+const jsonStr = '{"name":"Sara","age":25,"country":"Kenya"}';
+const obj = JSON.parse(jsonStr);
+console.log(obj.name, obj.age, obj.country);
+</script>
+
+
+<script>
+const weather = {
+    temperature: 32,
+    humidity: "70%",
+    condition: "Sunny" 
+};
+const json = JSON.stringify(weather);
+const backToObject = JSON.parse(json);
+console.log(backToObject);
+</script>
+
+</body>
+</html>
